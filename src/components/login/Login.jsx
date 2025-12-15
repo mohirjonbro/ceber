@@ -1,4 +1,4 @@
-import "../login/login.css";
+import "./Login.css";
 import React, { useState } from "react";
 
 const Login = ({ setSignet }) => {
