@@ -1,0 +1,315 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+.navbar-nav {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.nav-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: space-evenly;
+    height: 60px;
+
+}
+
+.sr-inp {
+    border: none;
+    background-color: transparent;
+    width: 80px;
+
+}
+
+.nav-inp {
+    border: none;
+    background-color: #F5F5F5;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    height: 34px;
+    width: 250px;
+    border-radius: 5px;
+}
+
+.nav-ul {
+    display: flex;
+    gap: 50px;
+}
+
+.sr-icon {
+    font-size: 30px;
+}
+
+.bask {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.bask p {
+    font-size: 20px;
+}
+
+.cart {
+    width: 80%;
+    height: auto;
+    min-height: 500px;
+    justify-self: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+}
+
+.cart-ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.left-card {
+    width: 50%;
+}
+
+.cart-item {
+    border-radius: 10px;
+    width: 550px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    background-color: #F6F6F6;
+}
+
+.cart-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.cart-info p,
+.item-price {
+    font-family: "Baloo Bhai 2", sans-serif;
+    margin: 0;
+}
+
+.item-price {
+    font-weight: 800;
+}
+
+.cart-info {
+    gap: 20px;
+    display: flex;
+}
+
+.count-btn {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    border: none;
+    background-color: transparent;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.total {
+    font-weight: 700;
+    font-family: "Baloo Bhai 2", sans-serif;
+    border: 1px solid grey;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.delete-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    background-color: transparent;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.total-title {
+    font-family: "Baloo Bhai 2", sans-serif;
+    margin-bottom: 20px;
+    justify-self: start;
+}
+
+.right-card {
+    min-width: 50%;
+    width: auto;
+    padding: 50px;
+    border: 1px solid grey;
+}
+
+.total.form {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.form-inp {
+  border-radius: 9px;
+  padding: 10px 15px;
+  margin-bottom: 25px;
+  border: 1px solid gray;
+  width: 100%;
+}
+
+
+label {
+    display: block;
+    color: gray;
+    margin-bottom: 10px;
+}
+.btn-inp {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid gray;
+  border-radius: 9px;
+  padding: 5px;
+  margin-bottom: 50px;
+}
+.btn-inp input {
+  flex: 1;
+  border: none;
+  outline: none;
+  height: 35px; 
+  padding: 0 10px;
+  border-radius: 5px;
+}
+.apply-btn {
+  border: 1px solid black;
+  padding: 5px 10px;
+  border-radius: 3px;
+  background-color: transparent;
+  cursor: pointer;
+}
+.total-price .price-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 10px; 
+}
+.check{
+    margin-top: 40px;
+    border: none;
+    background-color: black;
+    width: 100%;
+    height: 50px;
+    color: white;
+    font-size: 25px;
+    border-radius: 10px;
+}
+.Stepcontainer{
+    width: 80%;
+    height: auto;
+    min-height: 500px;
+    justify-self: center;
+}
+.levels{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.home-inp{
+    color: black;
+    font-size: 20px;
+    padding: 10px;
+}
+.opt1 ,
+.opt2{
+    width: 100%;
+    height: 100px;
+    background-color: #F6F6F6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+}
+.bl-home{
+    background-color: black;
+    color: white;
+    padding: 4px;
+    border-radius: 3px;
+}
+.addres{
+    margin-bottom: 10px;
+}
+.opp{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+.opt1{
+    margin-bottom: 30px;
+}
+.buttons{
+display: flex;
+justify-content: end;
+gap: 30px;
+}
+.next{
+    margin-top: 30px;
+    width: 160px;
+    border-radius: 10px;
+    height: 50px;
+}
+.last{
+    background-color: white;
+    border: 1px solid;
+}
+.again{
+        border: none;
+
+    background-color: black;
+    color: white;
+}
+.opt-addres{
+font-family: "Baloo Bhai 2", sans-serif;
+margin-bottom: 20px;
+}
+.ship-date{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+}
+.price-addres{
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.shippings{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    height: 50px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    padding: 15px;
+    font-family: "Baloo Bhai 2", sans-serif;
+
+}

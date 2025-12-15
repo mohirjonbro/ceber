@@ -1,0 +1,35 @@
+.products2 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+
+.card2 {
+  padding: 40px;
+  background: #f7f7f7;
+  text-align: left;
+}
+
+.card2-img {
+  width: 80%;
+  margin-bottom: 20px;
+}
+
+.card2-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card2-desc {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.card2-btn {
+  padding: 10px 25px;
+  background: transparent;
+  border: 1px solid #000;
+  border-radius: 6px;
+  cursor: pointer;
+}

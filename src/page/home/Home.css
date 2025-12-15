@@ -1,0 +1,104 @@
+.Home {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.five-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.five-sections > div {
+  background: #f6f6f6;
+  padding: 20px;
+  border-radius: 15px;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.five-sections > div:hover {
+  transform: translateY(-5px);
+}
+
+.five-sections h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.five-sections h2,
+.five-sections p {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.five-sections button {
+  padding: 10px 22px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.five-sections button:hover {
+  background: #333;
+}
+
+.five-sections img {
+  width: 100%;
+  height: auto;
+  margin-top: 15px;
+  object-fit: cover;
+}
+
+.category {
+  margin: 40px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+  text-align: center;
+}
+
+.category-card {
+  background: #ffffff;
+  padding: 20px 10px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 1px solid #ddd;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  border-color: #000;
+}
+
+.category-card .icon {
+  font-size: 35px;
+  margin-bottom: 8px;
+}
+
+.sale {
+  background-image: url("../../src/assets/bg.png");
+  width: 100%;
+  height: 350px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .sale h1 {
+    font-size: 30px;
+  }
+}

@@ -1,0 +1,47 @@
+.products-container {
+  width: 100%;
+  padding: 30px 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 1 qatorda 4 ta */
+  gap: 20px;
+}
+
+.product-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.product-img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+.product-card h4 {
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+}
+
+.buy-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px 0;
+  background: #000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
